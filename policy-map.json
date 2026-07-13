@@ -1,0 +1,29 @@
+{
+  "_note": "Bootstrap map of Meta Advertising Standards pages. Snapshot of the live index at transparency.meta.com/policies/ad-standards/ — VERIFY against the live index on every run before citing; Meta renames and moves these pages. If a URL 404s or the title has changed, re-resolve from the live index and tell the user the map has drifted.",
+  "_snapshot_date": "2026-07-13",
+  "index_url": "https://transparency.meta.com/policies/ad-standards/",
+  "policies": [
+    {"title": "Privacy Violations and Personal Attributes", "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/"},
+    {"title": "Fraud, Scams and Deceptive Practices", "url": "https://transparency.meta.com/policies/ad-standards/fraud-scams/fraud-scams-deceptive-practices/"},
+    {"title": "Unacceptable Business Practices", "url": "https://transparency.meta.com/policies/ad-standards/fraud-scams/unacceptable-business-practices/"},
+    {"title": "Health and Wellness", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/"},
+    {"title": "Spam", "url": "https://transparency.meta.com/policies/ad-standards/business-assets/spam/"},
+    {"title": "Profanity", "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/"},
+    {"title": "Suicide, Self-Injury, and Eating Disorders", "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/suicide-selfinjury-eating-disorders/"},
+    {"title": "Adult Nudity and Sexual Activity", "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-nudity-and-sexual-activity/"},
+    {"title": "Adult Sexual Solicitation and Sexually Explicit Language", "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/adult-sexual-solicitation-and-sexually-explicit-language/"},
+    {"title": "Discriminatory Practices", "url": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/discriminatory-practices/"},
+    {"title": "Misinformation", "url": "https://transparency.meta.com/policies/ad-standards/unacceptable-content/misinformation/"},
+    {"title": "Alcohol", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/alcohol/"},
+    {"title": "Drugs and Pharmaceuticals", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/"},
+    {"title": "Dating Ads", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/dating-ads/"},
+    {"title": "Financial and Insurance Products and Services", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/financial-services/"},
+    {"title": "Cryptocurrency Products and Services", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/"},
+    {"title": "Online Gambling and Games", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/gambling-games/"},
+    {"title": "Drug and Alcohol Addiction Treatment", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drug-alcohol-addiction-treatment/"},
+    {"title": "Commercial Exploitation of Crises and Controversial Events", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/commercial-exploitation-of-crises-and-controversial-events/"},
+    {"title": "Weapons, Ammunition or Explosives", "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/weapons-ammunitions-explosives/"},
+    {"title": "Ads about Social Issues, Elections or Politics", "url": "https://transparency.meta.com/policies/ad-standards/SIEP-advertising/SIEP/"},
+    {"title": "Community Standards", "url": "https://transparency.meta.com/policies/ad-standards/community-standards/"}
+  ]
+}
